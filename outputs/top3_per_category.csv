@@ -1,0 +1,19 @@
+category,rank_in_category,sku_id,sku_name,total_4w_units,total_4w_rev_inr,category_share_pct
+Beverages,1,SKU025,Rose Sharbat 750ml,3173.51,825113,30.52
+Beverages,2,SKU024,Coconut Water 200ml,2131.64,703442,26.02
+Beverages,3,SKU022,Filter Coffee 250g,4012.4,621922,23.0
+Diyas & Decor,1,SKU012,Rangoli Colour Set,1719.54,825380,37.12
+Diyas & Decor,2,SKU011,Clay Diya Pack of 12,1265.4,676989,30.45
+Diyas & Decor,3,SKU015,Torana Door Hanging,1246.73,280515,12.62
+Dry Fruits,1,SKU006,Almonds 500g,1410.21,1508925,24.49
+Dry Fruits,2,SKU007,Cashews 500g,1424.46,1474316,23.93
+Dry Fruits,3,SKU008,Raisins 500g,1361.29,1252386,20.33
+Snacks,1,SKU016,Namkeen Mix 400g,4840.24,895445,36.65
+Snacks,2,SKU020,Masala Peanuts 200g,2627.65,472977,19.36
+Snacks,3,SKU018,Chakli 250g,3622.36,380348,15.57
+Staples,1,SKU029,Sugar 1kg,4422.0,2785860,28.42
+Staples,2,SKU026,Sunflower Oil 1L,2784.2,2408333,24.57
+Staples,3,SKU030,Ghee 500ml,3891.34,2256977,23.03
+Sweets,1,SKU005,Rasgulla Tin 1kg,1847.09,1246786,27.9
+Sweets,2,SKU004,Motichoor Ladoo 500g,2229.73,1003379,22.46
+Sweets,3,SKU002,Soan Papdi 500g,1197.54,987970,22.11
